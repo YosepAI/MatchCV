@@ -1,0 +1,27 @@
+OFFRE D'EMPLOI – AI Engineer (CDI)
+Entreprise : NovaMind, Lyon (télétravail 3 jours/semaine)
+
+NovaMind développe des assistants intelligents pour les services clients des grandes entreprises.
+
+MISSIONS
+- Concevoir et déployer en production des applications basées sur les grands modèles de langage (LLM)
+- Construire des pipelines RAG (recherche documentaire + génération)
+- Développer des agents capables d'utiliser des outils et des API
+- Évaluer la qualité des réponses des modèles (jeux de tests, métriques, suivi des hallucinations)
+- Optimiser les coûts et la latence des appels aux modèles
+- Collaborer avec les équipes produit et back-end
+
+PROFIL RECHERCHÉ
+- 3 ans d'expérience minimum en machine learning ou en développement IA
+- Excellente maîtrise de Python
+- Expérience en mise en production d'applications LLM
+- Maîtrise des bases de données vectorielles (pgvector, Pinecone, Qdrant ou équivalent)
+- Développement d'API avec FastAPI
+- Docker et Kubernetes
+- Connaissance d'un cloud (AWS, GCP ou Azure)
+- Maîtrise des techniques de prompt engineering et d'évaluation des LLM
+- Expérience en fine-tuning de modèles appréciée
+- Connaissance des pratiques LLMOps (monitoring, versionnage des prompts) souhaitée
+- Anglais professionnel
+
+Salaire : 55 000 – 68 000 € brut annuel

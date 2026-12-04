@@ -1,0 +1,59 @@
+Inès Valcourt
+AI Engineer – Applications LLM
+8 avenue Berthelot, 69003 Lyon
+ines.valcourt@mail-test.fr | 07 98 76 54 32
+Née le 22/09/1995 (30 ans) – Nationalité française – Mariée
+github.com/ines-valcourt-test
+
+PROFIL
+AI engineer avec 4 ans d'expérience, dont 2 ans dédiés aux applications basées sur les LLM.
+Spécialisée dans les pipelines RAG et les agents conversationnels mis en production.
+
+COMPÉTENCES TECHNIQUES
+- Langages : Python (avancé), TypeScript (intermédiaire), SQL
+- LLM : API OpenAI et Anthropic, LangChain, LlamaIndex, prompt engineering, function calling
+- RAG : découpage de documents, embeddings, recherche hybride, reranking
+- Bases vectorielles : pgvector, Qdrant
+- Évaluation : jeux de tests de questions-réponses, LLM-as-a-judge, Ragas
+- Back-end : FastAPI, Redis, PostgreSQL
+- Déploiement : Docker, GitHub Actions
+- Cloud : AWS (Lambda, ECS, Bedrock)
+- Machine learning : scikit-learn, notions de PyTorch
+
+COMPÉTENCES COMPORTEMENTALES
+Autonomie, sens du produit, communication avec les équipes métier, esprit d'équipe
+
+EXPÉRIENCES PROFESSIONNELLES
+
+AI Engineer – Supportia, Lyon (CDI) – mars 2023 à aujourd'hui
+- Conception et mise en production d'un assistant RAG pour le support client (40 000 documents)
+- Développement d'un agent capable d'interroger l'API de facturation et le CRM
+- Mise en place d'un jeu de tests de 300 questions pour évaluer les réponses
+- Réduction des coûts d'appel aux modèles par mise en cache et choix de modèles plus légers
+- Réalisations : 35 % des tickets résolus sans intervention humaine ; coût par conversation divisé par 3 ; temps de réponse moyen ramené à 2 secondes
+- Outils : Python, FastAPI, LangChain, pgvector, Docker, AWS ECS, Bedrock
+
+Développeuse Python / Machine Learning – DataFlow Services, Lyon (CDI) – septembre 2021 à février 2023
+- Développement d'API REST en FastAPI pour exposer des modèles de classification
+- Modèles de classification de documents (scikit-learn)
+- Automatisation des déploiements avec Docker et GitHub Actions
+- Réalisations : temps de traitement des documents réduit de 40 %
+- Outils : Python, FastAPI, scikit-learn, Docker, PostgreSQL
+
+FORMATION
+- Diplôme d'ingénieur en informatique, option intelligence artificielle – INSA Lyon – 2021
+
+CERTIFICATIONS
+- AWS Certified Developer – Associate (2022)
+
+PROJETS PERSONNELS
+- Assistant de recherche dans la documentation open source de FastAPI (RAG avec Qdrant), 200 étoiles sur GitHub
+
+LANGUES
+Français : langue maternelle
+Anglais : professionnel (B2)
+
+Permis B – Mobilité : Lyon et alentours – Disponibilité : préavis de 1 mois
+
+CENTRES D'INTÉRÊT
+Escalade, cuisine

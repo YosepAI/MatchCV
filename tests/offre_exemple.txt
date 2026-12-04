@@ -1,0 +1,17 @@
+OFFRE D'EMPLOI – Développeur·se Python Senior (CDI)
+Entreprise : TransportPlus, Lyon (télétravail 2 jours/semaine)
+
+MISSIONS
+- Concevoir et maintenir des API back-end en Python
+- Participer à l'architecture microservices de la plateforme
+- Accompagner et former les développeurs juniors
+- Garantir la qualité du code (tests, revues de code)
+
+PROFIL RECHERCHÉ
+- 5 ans d'expérience minimum en développement Python
+- Maîtrise de FastAPI ou Django
+- Bonne connaissance de PostgreSQL et Docker
+- Expérience avec Kubernetes appréciée
+- Anglais professionnel
+
+Salaire : 50 000 – 60 000 € brut annuel

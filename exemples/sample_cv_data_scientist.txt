@@ -1,0 +1,43 @@
+Yanis Dubreuil (fictional profile)
+Data Scientist – Machine Learning
+
+PROFILE
+Data scientist with 6 years' experience in statistical modelling and machine learning.
+Strong background in applied mathematics. Wants to move into AI engineering
+and putting language models into production.
+
+TECHNICAL SKILLS
+- Languages: Python (expert), SQL (advanced), R (intermediate)
+- Machine learning: scikit-learn, XGBoost, LightGBM, PyTorch, TensorFlow (basics)
+- Deep learning: convolutional networks, LSTM, BERT fine-tuning for text classification
+- Data: pandas, NumPy, Spark (PySpark), Airflow
+- MLOps: MLflow, Git, Docker (basic use)
+- Cloud: AWS (S3, SageMaker), basic GCP
+
+EXPERIENCE
+
+Senior Data Scientist – Banque Horizon, Lyon – January 2022 to present
+- Credit scoring models (XGBoost, logistic regression)
+- Near real-time card fraud detection
+- Fine-tuned a BERT model to classify customer complaints
+- Mentored 2 junior data scientists
+- Results: fraud losses down 18%; 70% of complaints classified automatically
+- Tools: Python, PySpark, XGBoost, PyTorch, MLflow, AWS SageMaker
+
+Data Scientist – AssurPlus, Villeurbanne – September 2019 to December 2021
+- Claims forecasting models (time series, Prophet, LSTM)
+- Customer segmentation (k-means, PCA)
+- Tools: Python, R, SQL, Power BI, scikit-learn
+
+EDUCATION
+- Master's degree in applied mathematics and statistics – Université Lyon 1 – 2018
+
+CERTIFICATIONS
+- AWS Certified Machine Learning – Specialty (2023)
+
+PERSONAL PROJECTS
+- Question-answering chatbot on PDF documents: weekend prototype built with the OpenAI API and LangChain, not deployed
+
+LANGUAGES
+French: native
+English: fluent (TOEIC 905)

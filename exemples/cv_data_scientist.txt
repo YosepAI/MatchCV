@@ -1,0 +1,67 @@
+Yanis Dubreuil
+Data Scientist – Machine Learning
+12 rue des Tanneurs, 69007 Lyon
+yanis.dubreuil@mail-test.fr | 06 12 34 56 78
+Né le 03/04/1993 (32 ans) – Nationalité française – Célibataire
+linkedin.com/in/yanis-dubreuil-test
+
+PROFIL
+Data scientist avec 6 ans d'expérience en modélisation statistique et machine learning.
+Solide bagage en mathématiques appliquées. Souhaite évoluer vers l'AI engineering
+et la mise en production de modèles de langage.
+
+COMPÉTENCES TECHNIQUES
+- Langages : Python (expert), SQL (avancé), R (intermédiaire)
+- Machine learning : scikit-learn, XGBoost, LightGBM, PyTorch, TensorFlow (bases)
+- Deep learning : réseaux de neurones convolutifs, LSTM, fine-tuning de BERT pour la classification de textes
+- Mathématiques : statistiques bayésiennes, optimisation, algèbre linéaire, séries temporelles
+- Données : pandas, NumPy, Spark (PySpark), Airflow
+- MLOps : MLflow, Git, Docker (utilisation de base)
+- Cloud : AWS (S3, SageMaker), notions de GCP
+- Visualisation : Matplotlib, Plotly, Power BI
+
+COMPÉTENCES COMPORTEMENTALES
+Rigueur, pédagogie, esprit d'analyse, travail en équipe, curiosité
+
+EXPÉRIENCES PROFESSIONNELLES
+
+Data Scientist Senior – Banque Horizon, Lyon (CDI) – janvier 2022 à aujourd'hui
+- Conception de modèles de scoring de crédit (XGBoost, régression logistique)
+- Détection de fraude sur les transactions par carte en temps quasi réel
+- Fine-tuning d'un modèle BERT pour classer les réclamations clients
+- Encadrement de 2 data scientists juniors
+- Réalisations : réduction de 18 % des pertes liées à la fraude ; classement automatique de 70 % des réclamations
+- Outils : Python, PySpark, XGBoost, PyTorch, MLflow, AWS SageMaker
+
+Data Scientist – AssurPlus, Villeurbanne (CDI) – septembre 2019 à décembre 2021
+- Modèles de prévision de la sinistralité (séries temporelles, Prophet, LSTM)
+- Segmentation de la clientèle (k-means, ACP)
+- Création de tableaux de bord pour la direction
+- Réalisations : erreur de prévision réduite de 25 %
+- Outils : Python, R, SQL, Power BI, scikit-learn
+
+Data Analyst – StatConseil, Lyon (CDD) – janvier 2019 à août 2019
+- Analyses statistiques et études de marché pour des clients du retail
+- Outils : SQL, R, Excel
+
+FORMATION
+- Master Mathématiques appliquées et statistiques – Université Claude Bernard Lyon 1 – 2018
+- Licence Mathématiques – Université Claude Bernard Lyon 1 – 2016
+
+CERTIFICATIONS
+- AWS Certified Machine Learning – Specialty (2023)
+- Deep Learning Specialization – Coursera (2021)
+
+PROJETS PERSONNELS
+- Chatbot de questions-réponses sur des documents PDF : prototype réalisé en week-end avec l'API OpenAI et LangChain, non déployé
+- Contributions à une bibliothèque open source de séries temporelles (corrections de bugs)
+
+LANGUES
+Français : langue maternelle
+Anglais : courant (TOEIC 905)
+Espagnol : notions
+
+Permis B – Mobilité : région lyonnaise – Disponibilité : préavis de 3 mois
+
+CENTRES D'INTÉRÊT
+Échecs, course à pied, photographie

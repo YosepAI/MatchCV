@@ -1,0 +1,413 @@
+[
+ {
+  "id": "ai_engineer",
+  "titre": "AI Engineer · NovaMind (fictional)",
+  "profil": "Inès, AI engineer with 4 years' experience",
+  "cv": "sample_cv_ai_engineer.txt",
+  "offre": "sample_offer_ai_engineer.txt",
+  "score": 89,
+  "exigences": [
+   {
+    "exigence": "At least 3 years' experience in machine learning or AI development",
+    "importance": "obligatoire",
+    "statut": "satisfaite",
+    "preuves": [
+     {
+      "citation": "AI engineer with 4 years' experience, including 2 years dedicated to LLM-based applications",
+      "rubrique": "summary"
+     }
+    ],
+    "explication": "4 years of AI experience, above the 3 years required.",
+    "preuves_rejetees": []
+   },
+   {
+    "exigence": "Excellent Python skills",
+    "importance": "obligatoire",
+    "statut": "satisfaite",
+    "preuves": [
+     {
+      "citation": "Python (advanced)",
+      "rubrique": "technical skills"
+     }
+    ],
+    "explication": "Python is listed as advanced and used in both roles.",
+    "preuves_rejetees": []
+   },
+   {
+    "exigence": "Experience putting LLM applications into production",
+    "importance": "obligatoire",
+    "statut": "satisfaite",
+    "preuves": [
+     {
+      "citation": "Designed and put into production a RAG assistant for customer support (40,000 documents)",
+      "rubrique": "experience · Supportia"
+     }
+    ],
+    "explication": "A RAG assistant was put into production, with measured results.",
+    "preuves_rejetees": []
+   },
+   {
+    "exigence": "Build agents that can use tools and APIs",
+    "importance": "obligatoire",
+    "statut": "satisfaite",
+    "preuves": [
+     {
+      "citation": "Built an agent able to query the billing API and the CRM",
+      "rubrique": "experience · Supportia"
+     }
+    ],
+    "explication": "An agent connected to two of the company's tools.",
+    "preuves_rejetees": []
+   },
+   {
+    "exigence": "Strong knowledge of vector databases",
+    "importance": "obligatoire",
+    "statut": "satisfaite",
+    "preuves": [
+     {
+      "citation": "pgvector",
+      "rubrique": "technical skills"
+     },
+     {
+      "citation": "Qdrant",
+      "rubrique": "personal projects"
+     }
+    ],
+    "explication": "Two of the vector databases named in the offer are used.",
+    "preuves_rejetees": []
+   },
+   {
+    "exigence": "API development with FastAPI",
+    "importance": "obligatoire",
+    "statut": "satisfaite",
+    "preuves": [
+     {
+      "citation": "Built REST APIs with FastAPI to serve classification models",
+      "rubrique": "experience · DataFlow Services"
+     }
+    ],
+    "explication": "FastAPI is used in both roles.",
+    "preuves_rejetees": []
+   },
+   {
+    "exigence": "Docker and Kubernetes",
+    "importance": "obligatoire",
+    "statut": "partielle",
+    "preuves": [
+     {
+      "citation": "Docker",
+      "rubrique": "technical skills"
+     }
+    ],
+    "explication": "Docker is there, but Kubernetes does not appear anywhere in the CV.",
+    "preuves_rejetees": []
+   },
+   {
+    "exigence": "Knowledge of a cloud platform (AWS, GCP or Azure)",
+    "importance": "obligatoire",
+    "statut": "satisfaite",
+    "preuves": [
+     {
+      "citation": "AWS Certified Developer – Associate (2022)",
+      "rubrique": "certifications"
+     }
+    ],
+    "explication": "AWS used in production, with a certification.",
+    "preuves_rejetees": []
+   },
+   {
+    "exigence": "Prompt engineering and LLM evaluation",
+    "importance": "obligatoire",
+    "statut": "satisfaite",
+    "preuves": [
+     {
+      "citation": "Set up a 300-question test set to evaluate the answers",
+      "rubrique": "experience · Supportia"
+     }
+    ],
+    "explication": "Evaluation backed by a dedicated test set.",
+    "preuves_rejetees": []
+   },
+   {
+    "exigence": "Professional English",
+    "importance": "obligatoire",
+    "statut": "satisfaite",
+    "preuves": [
+     {
+      "citation": "professional (B2)",
+      "rubrique": "languages"
+     }
+    ],
+    "explication": "Professional level (B2).",
+    "preuves_rejetees": []
+   },
+   {
+    "exigence": "Experience fine-tuning models",
+    "importance": "souhaitee",
+    "statut": "absente",
+    "preuves": [],
+    "explication": "No fine-tuning experience in the CV.",
+    "preuves_rejetees": []
+   },
+   {
+    "exigence": "LLMOps practices (monitoring, prompt versioning)",
+    "importance": "souhaitee",
+    "statut": "partielle",
+    "preuves": [
+     {
+      "citation": "Reduced model call costs through caching and lighter models",
+      "rubrique": "experience · Supportia"
+     }
+    ],
+    "explication": "Cost optimisation in production, but nothing on monitoring or prompt versioning.",
+    "preuves_rejetees": []
+   }
+  ],
+  "questions": [
+   {
+    "question": "The offer asks for Kubernetes and your CV doesn't mention it. How would you get up to speed on our deployments in your first weeks?",
+    "exigence": "Docker and Kubernetes",
+    "type": "ecart",
+    "pourquoi": "They want to know if the gap can be closed quickly."
+   },
+   {
+    "question": "You have never fine-tuned a model. When would you choose fine-tuning over RAG, and how would you go about it?",
+    "exigence": "Experience fine-tuning models",
+    "type": "ecart",
+    "pourquoi": "They test your understanding, in the absence of experience."
+   },
+   {
+    "question": "Once your assistant was live, how did you know it was getting worse? Who versioned the prompts?",
+    "exigence": "LLMOps practices (monitoring, prompt versioning)",
+    "type": "ecart",
+    "pourquoi": "They look for concrete monitoring practices."
+   },
+   {
+    "question": "35% of tickets solved without a human: how did you measure that figure, and what blocked the other 65%?",
+    "exigence": "Experience putting LLM applications into production",
+    "type": "approfondissement",
+    "pourquoi": "They check that the figure is solid and that you know its limits."
+   },
+   {
+    "question": "Your agent calls the billing API. How did you stop it from taking a harmful or wrong action?",
+    "exigence": "Build agents that can use tools and APIs",
+    "type": "approfondissement",
+    "pourquoi": "They assess your sense of safety with agents."
+   },
+   {
+    "question": "Tell us about your 300-question test set: how did you build it, and how often did you run it?",
+    "exigence": "Prompt engineering and LLM evaluation",
+    "type": "approfondissement",
+    "pourquoi": "They want the method behind the evaluation."
+   },
+   {
+    "question": "You cut the cost per conversation by 3. Which decision had the most impact, and what did you trade off?",
+    "exigence": "LLMOps practices (monitoring, prompt versioning)",
+    "type": "approfondissement",
+    "pourquoi": "They test how you balance cost and quality."
+   }
+  ],
+  "bilan": {
+   "preuves": 12,
+   "rejetees": 0,
+   "statuts_corriges": 0,
+   "fidelite": 100
+  }
+ },
+ {
+  "id": "data_scientist",
+  "titre": "AI Engineer · NovaMind (fictional)",
+  "profil": "Yanis, data scientist with 6 years' experience",
+  "cv": "sample_cv_data_scientist.txt",
+  "offre": "sample_offer_ai_engineer.txt",
+  "score": 52,
+  "exigences": [
+   {
+    "exigence": "At least 3 years' experience in machine learning or AI development",
+    "importance": "obligatoire",
+    "statut": "satisfaite",
+    "preuves": [
+     {
+      "citation": "Data scientist with 6 years' experience in statistical modelling and machine learning",
+      "rubrique": "summary"
+     }
+    ],
+    "explication": "6 years of machine learning experience, well above the 3 years required.",
+    "preuves_rejetees": []
+   },
+   {
+    "exigence": "Excellent Python skills",
+    "importance": "obligatoire",
+    "statut": "satisfaite",
+    "preuves": [
+     {
+      "citation": "Python (expert)",
+      "rubrique": "technical skills"
+     }
+    ],
+    "explication": "Python listed as expert and used in every role.",
+    "preuves_rejetees": []
+   },
+   {
+    "exigence": "Experience putting LLM applications into production",
+    "importance": "obligatoire",
+    "statut": "partielle",
+    "preuves": [
+     {
+      "citation": "Question-answering chatbot on PDF documents: weekend prototype built with the OpenAI API and LangChain, not deployed",
+      "rubrique": "personal projects"
+     }
+    ],
+    "explication": "There is an LLM prototype, but it was never put into production.",
+    "preuves_rejetees": []
+   },
+   {
+    "exigence": "Build agents that can use tools and APIs",
+    "importance": "obligatoire",
+    "statut": "absente",
+    "preuves": [],
+    "explication": "Nothing in the CV shows work on agents.",
+    "preuves_rejetees": []
+   },
+   {
+    "exigence": "Strong knowledge of vector databases",
+    "importance": "obligatoire",
+    "statut": "absente",
+    "preuves": [],
+    "explication": "No vector database appears in the CV.",
+    "preuves_rejetees": []
+   },
+   {
+    "exigence": "API development with FastAPI",
+    "importance": "obligatoire",
+    "statut": "absente",
+    "preuves": [],
+    "explication": "No API development appears in the CV.",
+    "preuves_rejetees": []
+   },
+   {
+    "exigence": "Docker and Kubernetes",
+    "importance": "obligatoire",
+    "statut": "partielle",
+    "preuves": [
+     {
+      "citation": "Docker (basic use)",
+      "rubrique": "technical skills"
+     }
+    ],
+    "explication": "Basic Docker only, and no Kubernetes.",
+    "preuves_rejetees": []
+   },
+   {
+    "exigence": "Knowledge of a cloud platform (AWS, GCP or Azure)",
+    "importance": "obligatoire",
+    "statut": "satisfaite",
+    "preuves": [
+     {
+      "citation": "AWS Certified Machine Learning – Specialty (2023)",
+      "rubrique": "certifications"
+     }
+    ],
+    "explication": "AWS used at work and certified.",
+    "preuves_rejetees": []
+   },
+   {
+    "exigence": "Prompt engineering and LLM evaluation",
+    "importance": "obligatoire",
+    "statut": "absente",
+    "preuves": [],
+    "explication": "No prompt engineering or LLM evaluation work in the CV.",
+    "preuves_rejetees": []
+   },
+   {
+    "exigence": "Professional English",
+    "importance": "obligatoire",
+    "statut": "satisfaite",
+    "preuves": [
+     {
+      "citation": "fluent (TOEIC 905)",
+      "rubrique": "languages"
+     }
+    ],
+    "explication": "Fluent English, with a TOEIC score.",
+    "preuves_rejetees": []
+   },
+   {
+    "exigence": "Experience fine-tuning models",
+    "importance": "souhaitee",
+    "statut": "satisfaite",
+    "preuves": [
+     {
+      "citation": "Fine-tuned a BERT model to classify customer complaints",
+      "rubrique": "experience · Banque Horizon"
+     }
+    ],
+    "explication": "A real fine-tuning project in production at the bank.",
+    "preuves_rejetees": []
+   },
+   {
+    "exigence": "LLMOps practices (monitoring, prompt versioning)",
+    "importance": "souhaitee",
+    "statut": "partielle",
+    "preuves": [
+     {
+      "citation": "MLflow",
+      "rubrique": "technical skills"
+     }
+    ],
+    "explication": "MLflow shows MLOps habits, but nothing specific to language models.",
+    "preuves_rejetees": []
+   }
+  ],
+  "questions": [
+   {
+    "question": "Your only LLM project is a weekend prototype that was never deployed. Why should we trust you with assistants used by thousands of customers?",
+    "exigence": "Experience putting LLM applications into production",
+    "type": "ecart",
+    "pourquoi": "They want to know if you understand what production really requires."
+   },
+   {
+    "question": "The role is about agents that call tools and APIs. How would you design one that books a refund through our billing API?",
+    "exigence": "Build agents that can use tools and APIs",
+    "type": "ecart",
+    "pourquoi": "They test how you reason about a skill you haven't shown yet."
+   },
+   {
+    "question": "You have never used a vector database. How would you choose between pgvector and Qdrant for 40,000 documents?",
+    "exigence": "Strong knowledge of vector databases",
+    "type": "ecart",
+    "pourquoi": "They check whether you can learn fast and reason about trade-offs."
+   },
+   {
+    "question": "You've never built an API. How would you expose your fraud model to other teams?",
+    "exigence": "API development with FastAPI",
+    "type": "ecart",
+    "pourquoi": "They look for the engineering side behind the data science."
+   },
+   {
+    "question": "How would you measure whether an assistant's answers are good enough to go live?",
+    "exigence": "Prompt engineering and LLM evaluation",
+    "type": "ecart",
+    "pourquoi": "Evaluation is central to the role, and missing from your CV."
+   },
+   {
+    "question": "You fine-tuned BERT on customer complaints. What did you do when the model got a category wrong?",
+    "exigence": "Experience fine-tuning models",
+    "type": "approfondissement",
+    "pourquoi": "They want concrete details on a real strength."
+   },
+   {
+    "question": "Fraud losses down 18%: how was that figure measured, and what was your exact part in it?",
+    "exigence": "At least 3 years' experience in machine learning or AI development",
+    "type": "approfondissement",
+    "pourquoi": "They check that the result is solid and truly yours."
+   }
+  ],
+  "bilan": {
+   "preuves": 8,
+   "rejetees": 0,
+   "statuts_corriges": 0,
+   "fidelite": 100
+  }
+ }
+]

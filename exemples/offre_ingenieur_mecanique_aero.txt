@@ -1,0 +1,31 @@
+Ingénieur Conception Mécanique Aéronautique (H/F) – CDI – Toulouse (Blagnac)
+
+AéroStructures Sud, équipementier de rang 1 (450 salariés), conçoit des pièces de structure et des mécanismes pour avions commerciaux et hélicoptères. Pour renforcer notre bureau d'études, nous recherchons un ingénieur conception mécanique.
+
+MISSIONS
+- Concevoir des pièces de structure et des mécanismes (trappes, ferrures, supports) du cahier des charges jusqu'à la définition finale
+- Réaliser les calculs de dimensionnement statique et en fatigue par éléments finis
+- Produire les modèles 3D et les plans de définition sous CATIA V5
+- Participer aux revues de conception avec le client avionneur (échanges en anglais)
+- Accompagner l'industrialisation avec les équipes méthodes et les fournisseurs
+- Encadrer techniquement 2 dessinateurs-projeteurs
+
+PROFIL RECHERCHÉ
+Obligatoire :
+- Diplôme d'ingénieur ou master en génie mécanique
+- 5 ans d'expérience minimum en conception mécanique
+- Maîtrise avancée de CATIA V5 (Part Design, Assembly, Generative Shape Design)
+- Calcul par éléments finis (Nastran/Patran ou Ansys) pour le statique et la fatigue
+- Connaissance des exigences qualité aéronautiques (EN 9100) et de la cotation ISO GPS
+- Anglais professionnel courant (B2 minimum)
+
+Souhaité :
+- Expérience des matériaux composites et des alliages aéronautiques (titane, aluminium série 7000)
+- Première expérience d'encadrement technique
+- Automatisation de calculs en Python ou MATLAB
+- Connaissance d'un outil PLM (Enovia, Windchill ou SAP PLM)
+
+CONDITIONS
+- Salaire : 45 à 52 k€ brut annuel selon expérience
+- Télétravail : 1 jour par semaine
+- Prise de poste : dès que possible

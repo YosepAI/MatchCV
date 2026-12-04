@@ -1,0 +1,45 @@
+Inès Valcourt (fictional profile)
+AI Engineer – LLM applications
+
+PROFILE
+AI engineer with 4 years' experience, including 2 years dedicated to LLM-based applications.
+Specialised in RAG pipelines and conversational agents running in production.
+
+TECHNICAL SKILLS
+- Languages: Python (advanced), TypeScript (intermediate), SQL
+- LLMs: OpenAI and Anthropic APIs, LangChain, LlamaIndex, prompt engineering, function calling
+- RAG: document chunking, embeddings, hybrid search, reranking
+- Vector databases: pgvector, Qdrant
+- Evaluation: question-answer test sets, LLM-as-a-judge, Ragas
+- Back-end: FastAPI, Redis, PostgreSQL
+- Deployment: Docker, GitHub Actions
+- Cloud: AWS (Lambda, ECS, Bedrock)
+
+EXPERIENCE
+
+AI Engineer – Supportia, Lyon – March 2023 to present
+- Designed and put into production a RAG assistant for customer support (40,000 documents)
+- Built an agent able to query the billing API and the CRM
+- Set up a 300-question test set to evaluate the answers
+- Reduced model call costs through caching and lighter models
+- Results: 35% of tickets solved without human intervention; cost per conversation divided by 3
+- Tools: Python, FastAPI, LangChain, pgvector, Docker, AWS ECS, Bedrock
+
+Python / Machine Learning Developer – DataFlow Services, Lyon – September 2021 to February 2023
+- Built REST APIs with FastAPI to serve classification models
+- Document classification models (scikit-learn)
+- Automated deployments with Docker and GitHub Actions
+- Tools: Python, FastAPI, scikit-learn, Docker, PostgreSQL
+
+EDUCATION
+- Engineering degree in computer science, artificial intelligence major – INSA Lyon – 2021
+
+CERTIFICATIONS
+- AWS Certified Developer – Associate (2022)
+
+PERSONAL PROJECTS
+- Search assistant for the FastAPI open-source documentation (RAG with Qdrant), 200 stars on GitHub
+
+LANGUAGES
+French: native
+English: professional (B2)

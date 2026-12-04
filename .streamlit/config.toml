@@ -1,0 +1,8 @@
+# MatchCV theme (light mode) - palette « Sapin », the same as the presentation site
+[theme]
+base = "light"
+primaryColor = "#103D3A"              # sapin: main buttons
+backgroundColor = "#F8FAF5"           # paper: page background
+secondaryBackgroundColor = "#E3F4EC"  # light mint: soft surfaces
+textColor = "#103D3A"
+font = "Figtree:https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap"

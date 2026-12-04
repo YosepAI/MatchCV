@@ -1,0 +1,89 @@
+CV reçu     : cv_ingenieur_mecanique.pdf (2645 caractères)
+Offre reçue : offre_ingenieur_mecanique_aero.pdf (1660 caractères)
+
+1/3 Claude organise le CV...
+Tokens : 2777 en entrée, 1294 en sortie (environ 0.037 $)
+Vérification du modèle : OK
+
+2/3 Claude compare le CV à l'offre...
+Tokens : 3271 en entrée, 1335 en sortie (environ 0.040 $)
+Fidélité de Claude : 100 % (0 preuve(s) rejetée(s) sur 11, 0 statut(s) corrigé(s))
+
+3/3 Claude prépare les questions d'entretien...
+Tokens : 2063 en entrée, 1004 en sortie (environ 0.028 $)
+
+============================================================
+SCORE DE COMPATIBILITÉ : 61 / 100
+============================================================
+
+PREUVES
+
+✔ Engineering degree or master's in mechanical engineering (obligatoire, satisfaite)
+    « Diplôme d'ingénieur en génie mécanique »  [formations]
+    → The candidate holds an engineering degree in mechanical engineering from INSA Lyon.
+
+~ Minimum 5 years of experience in mechanical design (obligatoire, partielle)
+    « Ingénieur mécanique avec 4 ans d'expérience en conception de machines spéciales et de sous-ensembles industriels. »  [resume]
+    → The candidate has 4 years of experience, below the 5-year minimum.
+
+~ Advanced proficiency in CATIA V5 (Part Design, Assembly, GSD) (obligatoire, partielle)
+    « CATIA V5 (notions, projets d'école) »  [competences_techniques]
+    → CATIA V5 is known only at a basic level from school projects, not advanced.
+
+~ Finite element analysis (Nastran/Patran or Ansys) for static and fatigue (obligatoire, partielle)
+    « Ansys Mechanical (bases) »  [competences_techniques]
+    « SolidWorks Simulation »  [competences_techniques]
+    → Basic Ansys and SolidWorks Simulation are listed, but no fatigue analysis is mentioned.
+
+~ Knowledge of aerospace quality requirements (EN 9100) (obligatoire, partielle)
+    « ISO 9001 »  [competences_techniques]
+    → ISO 9001 is listed, but EN 9100 is not mentioned.
+
+✔ ISO GPS dimensioning (obligatoire, satisfaite)
+    « Cotation fonctionnelle et GD&T (ISO GPS) »  [competences_techniques]
+    → ISO GPS functional dimensioning is explicitly listed.
+
+~ Fluent professional English (B2 minimum) (obligatoire, partielle)
+    « B1, lecture de documentation technique »  [langues]
+    → English is at B1 level, below the required B2.
+
+~ Experience with composites and aerospace alloys (titanium, 7000-series aluminum) (souhaitée, partielle)
+    « Matériaux : aciers, aluminium, plastiques techniques (POM, PA6) »  [competences_techniques]
+    → Aluminium experience is listed, but no composites, titanium or 7000-series alloys.
+
+✘ First experience in technical supervision (souhaitée, absente)
+    → No technical supervision of staff is mentioned in the CV.
+
+~ Calculation automation in Python or MATLAB (souhaitée, partielle)
+    « MATLAB (intermédiaire) »  [competences_techniques]
+    → MATLAB is listed, but its use for calculation automation is not stated.
+
+✔ Knowledge of a PLM tool (Enovia, Windchill or SAP PLM) (souhaitée, satisfaite)
+    « SAP PLM »  [competences_techniques]
+    → SAP PLM is listed and was used in the current role.
+
+QUESTIONS D'ENTRETIEN
+
+1. The role requires advanced CATIA V5 proficiency in Part Design, Assembly and GSD, yet your CV lists only 'notions, projets d'école'. How would you be productive on aerospace parts from day one without relying on the team to train you?
+   (Advanced proficiency in CATIA V5 (Part Design, Assembly, GSD) : CATIA V5 is mandatory and the candidate only has academic exposure.)
+
+2. We ask for a minimum of 5 years in mechanical design and you have 4. Why should we choose you over a more senior profile?
+   (Minimum 5 years of experience in mechanical design : The candidate falls one year short of a mandatory requirement.)
+
+3. Your CV mentions Ansys Mechanical at a basic level and SolidWorks Simulation. Have you ever run a fatigue analysis yourself, and how did you validate the results without advanced FEA experience?
+   (Finite element analysis (Nastran/Patran or Ansys) for static and fatigue : Static and fatigue FEA is mandatory and the candidate's level is basic.)
+
+4. You know ISO 9001 but not EN 9100. What do you think EN 9100 adds for aerospace, and how quickly could you work within it?
+   (Knowledge of aerospace quality requirements (EN 9100) : The candidate lacks the mandatory aerospace quality standard.)
+
+5. The position requires B2 English minimum and you list B1, mostly for reading technical documentation. How would you handle a design review or a tough technical negotiation in English with an international customer?
+   (Fluent professional English (B2 minimum) : Spoken professional English is mandatory and below the required level.)
+
+6. You have no documented experience in technical supervision. Have you ever guided a junior engineer or a technician, and what makes you think you could take on this responsibility?
+   (First experience in technical supervision : Supervision experience is entirely absent from the CV.)
+
+7. You list functional dimensioning and GD&T (ISO GPS). Give a concrete example from your special machines work where your tolerancing choice solved an assembly or cost problem. What was the impact?
+   (ISO GPS dimensioning : Verify real, practical mastery of a mandatory skill.)
+
+8. You mention SAP PLM. What exactly was your role in it: release management, change requests, BOM handling? Describe one difficulty you faced.
+   (Knowledge of a PLM tool (Enovia, Windchill or SAP PLM) : Assess the depth of the candidate's hands-on PLM use.)

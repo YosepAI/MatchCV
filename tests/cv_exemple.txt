@@ -1,0 +1,23 @@
+Camille Martin
+12 rue des Lilas, 69003 Lyon
+camille.martin@exemple.fr | 06 12 34 56 78
+Née le 14/03/1994 – Nationalité française
+
+DÉVELOPPEUSE PYTHON – 6 ans d'expérience
+
+EXPÉRIENCE
+2021 – aujourd'hui : Développeuse back-end, DataLogistique (Lyon)
+- Conception d'API REST avec FastAPI et PostgreSQL
+- Migration d'une application monolithique vers des microservices Docker
+- Encadrement de 2 développeurs juniors
+
+2018 – 2021 : Développeuse Python, WebSolutions (Villeurbanne)
+- Développement d'applications Django pour des clients PME
+- Mise en place de tests automatisés (pytest), couverture passée de 30 % à 80 %
+
+FORMATION
+2018 : Master Informatique, Université Lyon 1
+
+COMPÉTENCES
+Python, FastAPI, Django, PostgreSQL, Docker, Git, pytest, CI/CD (GitLab)
+Anglais : courant (TOEIC 910)

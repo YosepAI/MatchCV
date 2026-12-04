@@ -1,0 +1,211 @@
+{
+ "titre": "Sample analysis (fictional CV and job offer): AI Engineer with 4 years' experience vs. an AI Engineer role at NovaMind",
+ "score": 89,
+ "exigences": [
+  {
+   "exigence": "At least 3 years' experience in machine learning or AI development",
+   "importance": "obligatoire",
+   "statut": "satisfaite",
+   "preuves": [
+    {
+     "citation": "AI engineer avec 4 ans d'expérience, dont 2 ans dédiés aux applications basées sur les LLM",
+     "rubrique": "summary"
+    }
+   ],
+   "explication": "4 years of AI experience, above the 3 years required.",
+   "preuves_rejetees": []
+  },
+  {
+   "exigence": "Excellent Python skills",
+   "importance": "obligatoire",
+   "statut": "satisfaite",
+   "preuves": [
+    {
+     "citation": "Python (avancé)",
+     "rubrique": "technical skills"
+    }
+   ],
+   "explication": "Python is listed as advanced and used in both roles.",
+   "preuves_rejetees": []
+  },
+  {
+   "exigence": "Experience putting LLM applications into production",
+   "importance": "obligatoire",
+   "statut": "satisfaite",
+   "preuves": [
+    {
+     "citation": "Conception et mise en production d'un assistant RAG pour le support client (40 000 documents)",
+     "rubrique": "experience · tasks"
+    }
+   ],
+   "explication": "A RAG assistant was put into production, with measured results.",
+   "preuves_rejetees": []
+  },
+  {
+   "exigence": "Build agents that can use tools and APIs",
+   "importance": "obligatoire",
+   "statut": "satisfaite",
+   "preuves": [
+    {
+     "citation": "Développement d'un agent capable d'interroger l'API de facturation et le CRM",
+     "rubrique": "experience · tasks"
+    }
+   ],
+   "explication": "An agent connected to two of the company's tools.",
+   "preuves_rejetees": []
+  },
+  {
+   "exigence": "Strong knowledge of vector databases",
+   "importance": "obligatoire",
+   "statut": "satisfaite",
+   "preuves": [
+    {
+     "citation": "pgvector",
+     "rubrique": "experience · tools"
+    },
+    {
+     "citation": "Qdrant",
+     "rubrique": "projects · tools"
+    }
+   ],
+   "explication": "Two of the vector databases named in the offer are used.",
+   "preuves_rejetees": []
+  },
+  {
+   "exigence": "API development with FastAPI",
+   "importance": "obligatoire",
+   "statut": "satisfaite",
+   "preuves": [
+    {
+     "citation": "Développement d'API REST en FastAPI pour exposer des modèles de classification",
+     "rubrique": "experience · tasks"
+    }
+   ],
+   "explication": "FastAPI is used in both roles.",
+   "preuves_rejetees": []
+  },
+  {
+   "exigence": "Docker and Kubernetes",
+   "importance": "obligatoire",
+   "statut": "partielle",
+   "preuves": [
+    {
+     "citation": "Docker",
+     "rubrique": "experience · tools"
+    }
+   ],
+   "explication": "Docker is there, but Kubernetes does not appear anywhere in the CV.",
+   "preuves_rejetees": []
+  },
+  {
+   "exigence": "Knowledge of a cloud platform (AWS, GCP or Azure)",
+   "importance": "obligatoire",
+   "statut": "satisfaite",
+   "preuves": [
+    {
+     "citation": "AWS Certified Developer – Associate (2022)",
+     "rubrique": "certifications"
+    }
+   ],
+   "explication": "AWS used in production, with a certification.",
+   "preuves_rejetees": []
+  },
+  {
+   "exigence": "Prompt engineering and LLM evaluation",
+   "importance": "obligatoire",
+   "statut": "satisfaite",
+   "preuves": [
+    {
+     "citation": "Mise en place d'un jeu de tests de 300 questions pour évaluer les réponses",
+     "rubrique": "experience · tasks"
+    }
+   ],
+   "explication": "Evaluation backed by a dedicated test set.",
+   "preuves_rejetees": []
+  },
+  {
+   "exigence": "Professional English",
+   "importance": "obligatoire",
+   "statut": "satisfaite",
+   "preuves": [
+    {
+     "citation": "professionnel (B2)",
+     "rubrique": "languages"
+    }
+   ],
+   "explication": "Professional level (B2).",
+   "preuves_rejetees": []
+  },
+  {
+   "exigence": "Experience fine-tuning models",
+   "importance": "souhaitee",
+   "statut": "absente",
+   "preuves": [],
+   "explication": "No fine-tuning experience in the CV.",
+   "preuves_rejetees": []
+  },
+  {
+   "exigence": "LLMOps practices (monitoring, prompt versioning)",
+   "importance": "souhaitee",
+   "statut": "partielle",
+   "preuves": [
+    {
+     "citation": "Réduction des coûts d'appel aux modèles par mise en cache et choix de modèles plus légers",
+     "rubrique": "experience · tasks"
+    }
+   ],
+   "explication": "Cost optimisation in production, but nothing on monitoring or prompt versioning.",
+   "preuves_rejetees": []
+  }
+ ],
+ "questions": [
+  {
+   "question": "The offer asks for Kubernetes and your CV doesn't mention it. How would you get up to speed on our deployments in your first weeks?",
+   "exigence": "Docker and Kubernetes",
+   "type": "ecart",
+   "pourquoi": "They want to know if the gap can be closed quickly."
+  },
+  {
+   "question": "You have never fine-tuned a model. When would you choose fine-tuning over RAG, and how would you go about it?",
+   "exigence": "Experience fine-tuning models",
+   "type": "ecart",
+   "pourquoi": "They test your understanding, in the absence of experience."
+  },
+  {
+   "question": "Once your assistant was live, how did you know it was getting worse? Who versioned the prompts?",
+   "exigence": "LLMOps practices (monitoring, prompt versioning)",
+   "type": "ecart",
+   "pourquoi": "They look for concrete monitoring practices."
+  },
+  {
+   "question": "35% of tickets solved without a human: how did you measure that figure, and what blocked the other 65%?",
+   "exigence": "Experience putting LLM applications into production",
+   "type": "approfondissement",
+   "pourquoi": "They check that the figure is solid and that you know its limits."
+  },
+  {
+   "question": "Your agent calls the billing API. How did you stop it from taking a harmful or wrong action?",
+   "exigence": "Build agents that can use tools and APIs",
+   "type": "approfondissement",
+   "pourquoi": "They assess your sense of safety with agents."
+  },
+  {
+   "question": "Tell us about your 300-question test set: how did you build it, and how often did you run it?",
+   "exigence": "Prompt engineering and LLM evaluation",
+   "type": "approfondissement",
+   "pourquoi": "They want the method behind the evaluation."
+  },
+  {
+   "question": "You cut the cost per conversation by 3. Which decision had the most impact, and what did you trade off?",
+   "exigence": "LLMOps practices (monitoring, prompt versioning)",
+   "type": "approfondissement",
+   "pourquoi": "They test how you balance cost and quality."
+  }
+ ],
+ "bilan": {
+  "preuves": 12,
+  "rejetees": 0,
+  "statuts_corriges": 0,
+  "fidelite": 100
+ }
+}

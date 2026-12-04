@@ -1,0 +1,6 @@
+anthropic
+pypdf
+pydantic
+python-dotenv
+python-docx
+streamlit>=1.36

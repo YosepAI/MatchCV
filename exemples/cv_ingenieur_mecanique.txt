@@ -1,0 +1,53 @@
+Thomas Lefèvre
+Ingénieur Conception Mécanique
+8 allée des Tilleuls, 69100 Villeurbanne
+thomas.lefevre@mail-test.fr | 06 72 14 58 33
+Né le 03/09/1996 (30 ans) – Nationalité : française – Pacsé
+linkedin.com/in/thomas-lefevre-test
+
+PROFIL
+Ingénieur mécanique avec 4 ans d'expérience en conception de machines spéciales et de sous-ensembles industriels.
+Rigoureux, à l'aise du cahier des charges jusqu'à la mise en production. Souhaite évoluer vers le secteur aéronautique.
+
+COMPÉTENCES
+- CAO : SolidWorks (avancé, certifié CSWP), CATIA V5 (notions, projets d'école), AutoCAD (intermédiaire)
+- Calcul : résistance des matériaux, dimensionnement de liaisons, calcul de roulements, simulation SolidWorks Simulation, Ansys Mechanical (bases)
+- Méthodes : cotation fonctionnelle et GD&T (ISO GPS), AMDEC, analyse de la valeur, plans de contrôle
+- Matériaux : aciers, aluminium, plastiques techniques (POM, PA6)
+- Outils : MATLAB (intermédiaire), Excel avancé (VBA), SAP PLM
+- Qualité : ISO 9001
+- Langues : français (langue maternelle), anglais (B1, lecture de documentation technique), allemand (notions)
+
+EXPÉRIENCE PROFESSIONNELLE
+
+Ingénieur conception mécanique – Automatix Industrie, Lyon (CDI) – septembre 2022 à aujourd'hui
+- Conception de machines spéciales d'assemblage pour l'automobile (sous-ensembles de 50 à 300 pièces)
+- Dimensionnement des structures mécano-soudées et des systèmes de transmission
+- Rédaction des dossiers de plans et des nomenclatures, suivi des fournisseurs d'usinage
+- Réalisation : réduction de 18 % du coût d'un module de convoyage par la standardisation de 40 pièces
+- Réalisation : livraison de 6 machines dans les délais, avec moins de 2 % de reprises en montage
+- Outils : SolidWorks, SolidWorks Simulation, SAP PLM
+
+Ingénieur méthodes (alternance puis CDD) – MécaPrécis, Saint-Étienne – septembre 2020 à août 2022
+- Industrialisation de pièces usinées en aluminium pour l'équipement médical
+- Mise en place de gammes de fabrication et de plans de contrôle
+- Animation d'AMDEC process avec l'atelier
+- Réalisation : baisse du taux de rebut de 7 % à 3 % sur une famille de pièces
+- Outils : AutoCAD, Excel VBA
+
+FORMATION
+- Diplôme d'ingénieur en génie mécanique – INSA Lyon – 2022
+- DUT Génie mécanique et productique – IUT de Saint-Étienne – 2019
+
+CERTIFICATIONS
+- Certified SolidWorks Professional (CSWP) – 2023
+
+PROJETS
+- Projet de fin d'études : conception d'un bras de préhension léger pour cobot (SolidWorks, Ansys Mechanical, optimisation topologique simple)
+- Projet associatif : châssis d'un véhicule électrique pour le Shell Eco-marathon (CATIA V5, tubes acier)
+
+INFORMATIONS COMPLÉMENTAIRES
+- Permis B
+- Mobilité : France entière
+- Disponibilité : préavis de 2 mois
+- Centres d'intérêt : escalade, impression 3D, modélisme

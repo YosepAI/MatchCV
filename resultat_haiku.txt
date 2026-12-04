@@ -1,0 +1,86 @@
+CV reçu     : cv_ingenieur_mecanique.pdf (2645 caractères)
+Offre reçue : offre_ingenieur_mecanique_aero.pdf (1660 caractères)
+
+1/3 Claude organise le CV...
+Tokens : 2777 en entrée, 1299 en sortie (environ 0.001 $)
+Modèle utilisé : claude-haiku-5-5
+Vérification du modèle : OK
+
+2/3 Claude compare le CV à l'offre...
+Tokens : 3282 en entrée, 1229 en sortie (environ 0.001 $)
+Modèle utilisé : claude-haiku-5-5
+Fidélité de Claude : 91 % (1 preuve(s) rejetée(s) sur 11, 1 statut(s) corrigé(s))
+  Rejetée : « annees_experience": 4 » (introuvable dans le CV)
+
+3/3 Claude prépare les questions d'entretien...
+Tokens : 1918 en entrée, 1071 en sortie (environ 0.001 $)
+Modèle utilisé : claude-haiku-5-5
+
+============================================================
+SCORE DE COMPATIBILITÉ : 50 / 100
+============================================================
+
+PREUVES
+
+✔ Diploma of engineer or master in mechanical engineering (obligatoire, satisfaite)
+    « Diplôme d'ingénieur en génie mécanique »  [formations]
+    → CV lists an engineering degree in mechanical engineering from INSA Lyon.
+
+✘ Minimum 5 years of experience in mechanical design (obligatoire, absente)
+    → Statut corrigé : aucune preuve retrouvée dans le CV.
+
+~ Advanced mastery of CATIA V5 (Part Design, Assembly, Generative Shape Design) (obligatoire, partielle)
+    « CATIA V5 (notions, projets d'école) »  [competences_techniques]
+    → CV only shows basic CATIA V5 knowledge from school projects, not advanced mastery.
+
+~ Finite element calculation (Nastran/Patran or Ansys) for static and fatigue analysis (obligatoire, partielle)
+    « Ansys Mechanical (bases) »  [competences_techniques]
+    « SolidWorks Simulation »  [competences_techniques]
+    → CV shows basic Ansys and SolidWorks Simulation, but no Nastran/Patran or fatigue analysis.
+
+~ Knowledge of aerospace quality requirements (EN 9100) and ISO GPS dimensioning (obligatoire, partielle)
+    « Cotation fonctionnelle et GD&T (ISO GPS) »  [competences_techniques]
+    « ISO 9001 »  [competences_techniques]
+    → CV shows ISO GPS skills and ISO 9001, but no mention of EN 9100.
+
+~ Professional English, B2 minimum (obligatoire, partielle)
+    « B1, lecture de documentation technique »  [langues]
+    → CV indicates English at B1 level, below the required B2.
+
+~ Experience with composite materials and aerospace alloys (titanium, 7000-series aluminium) (souhaitée, partielle)
+    « Aluminium »  [competences_techniques]
+    → CV mentions aluminium only, with no composites or titanium experience.
+
+✘ First experience in technical team leadership (souhaitée, absente)
+    → CV shows no technical supervision experience.
+
+~ Automation of calculations in Python or MATLAB (souhaitée, partielle)
+    « MATLAB (intermédiaire) »  [competences_techniques]
+    → CV shows intermediate MATLAB but no Python.
+
+✔ Knowledge of a PLM tool (Enovia, Windchill or SAP PLM) (souhaitée, satisfaite)
+    « SAP PLM »  [competences_techniques]
+    → CV lists SAP PLM, one of the accepted PLM tools.
+
+QUESTIONS D'ENTRETIEN
+
+1. The offer requires at least 5 years of mechanical design experience, and your CV does not show that. Why should we pick you over a more senior candidate?
+   (Minimum 5 years of experience in mechanical design : Exigence obligatoire totalement absente du CV.)
+
+2. The offer asks for advanced mastery of CATIA V5 across Part Design, Assembly and Generative Shape Design, yet your CV only lists basic notions from school projects. Can you honestly call that advanced, and what would you deliver on day one?
+   (Advanced mastery of CATIA V5 (Part Design, Assembly, Generative Shape Design) : Exigence obligatoire seulement partiellement couverte par des notions et projets d'école.)
+
+3. Ansys appears on your CV only as basics, and SolidWorks Simulation is the other tool listed. Walk me through a static or fatigue analysis you actually ran, from meshing to validation. If you cannot, how fast can you reach the level required here?
+   (Finite element calculation (Nastran/Patran or Ansys) for static and fatigue analysis : Exigence obligatoire couverte seulement par des bases en Ansys et SolidWorks Simulation, sans Nastran/Patran ni analyse de fatigue citée.)
+
+4. EN 9100 is mandatory for this role, but your CV only shows ISO 9001. What do you know about EN 9100 requirements that differ from ISO 9001, and where have you applied them?
+   (Knowledge of aerospace quality requirements (EN 9100) and ISO GPS dimensioning : Exigence obligatoire partiellement couverte : ISO 9001 présent, EN 9100 absent.)
+
+5. Your English is rated B1, but the role requires B2 minimum. How will you handle technical reviews and exchanges with international teams from day one?
+   (Professional English, B2 minimum : Niveau de langue obligatoire inférieur à l'exigence B2.)
+
+6. You list aluminium experience. Which aluminium alloys did you work with, and what did you have to decide about their behaviour under load? Have you ever worked with titanium or composites?
+   (Experience with composite materials and aerospace alloys (titanium, 7000-series aluminium) : Exigence souhaitée seulement partiellement couverte par l'aluminium, sans preuve sur titane, alliages 7000 ou composites.)
+
+7. Your CV shows GD&T and functional dimensioning under ISO GPS. Give me a concrete example of a tolerance stack-up you defined: which functional requirement, which features, and what result?
+   (Knowledge of aerospace quality requirements (EN 9100) and ISO GPS dimensioning : Cotation fonctionnelle citée : demander des faits concrets sur un cas réel.)

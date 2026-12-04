@@ -1,0 +1,27 @@
+JOB OFFER – AI Engineer (permanent contract)
+Company: NovaMind, Lyon (3 days a week remote) – fictional company
+
+NovaMind builds intelligent assistants for the customer service teams of large companies.
+
+RESPONSIBILITIES
+- Design and deploy applications based on large language models (LLMs) into production
+- Build RAG pipelines (document retrieval + generation)
+- Develop agents that can use tools and APIs
+- Evaluate the quality of model answers (test sets, metrics, hallucination tracking)
+- Optimise the cost and latency of model calls
+- Work with the product and back-end teams
+
+PROFILE
+- At least 3 years' experience in machine learning or AI development
+- Excellent Python skills
+- Experience putting LLM applications into production
+- Strong knowledge of vector databases (pgvector, Pinecone, Qdrant or similar)
+- API development with FastAPI
+- Docker and Kubernetes
+- Knowledge of a cloud platform (AWS, GCP or Azure)
+- Prompt engineering and LLM evaluation techniques
+- Experience fine-tuning models is a plus
+- Knowledge of LLMOps practices (monitoring, prompt versioning) is a plus
+- Professional English
+
+Salary: €55,000 – €68,000 gross per year
